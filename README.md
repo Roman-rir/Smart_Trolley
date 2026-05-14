@@ -4,19 +4,6 @@
 
 **Course:** INTELLIGENT ROBOTICS AND AUTOMATION (SPRING 24-25)
 
-**Section:** A
-
-**Submission Date:** 03-06-25
-
-**Group:** 7
-
-## Team Members
-
-| Name | ID |
-|------|-----|
-| MST. MAKSUDA AKTER SRABONI | 22-47578-2 |
-| KAUSHIK RAY | 22-46616-1 |
-| MD. ROBIUL ISLAM ROMAN | 22-46490-1 |
 
 ## Project Overview
 
