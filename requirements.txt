@@ -1,0 +1,9 @@
+# Core dependencies
+RPi.GPIO>=0.7.0
+picamera2>=1.0.0
+pyzbar>=0.1.9
+opencv-python>=4.8.0
+qrcode>=7.4.2
+Pillow>=10.0.0
+Flask>=3.0.0
+adafruit-circuitpython-rgb-display>=2.15.0

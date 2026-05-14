@@ -1,0 +1,14 @@
+# Set default behavior for text files
+* text=auto
+
+# Python files
+*.py text eol=lf
+
+# Markdown files
+*.md text eol=lf
+
+# PDF files
+*.pdf binary
+
+# HTML files
+*.html text eol=lf
